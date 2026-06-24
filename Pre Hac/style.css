@@ -1,0 +1,170 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(https://c.wallhere.com/photos/a6/f6/2700x1800_px_forest_landscape_Mount_Shuksan_mountains_nature_North_Cascades_National_Park_rock-1348909.jpg!d) no-repeat center center/cover;
+  min-height: 100vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 16px;
+}
+
+
+.hero-container {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  padding: 0 20px;
+}
+
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+}
+
+.btn-white {
+  background-color: white;
+  color: black;
+}
+
+.btn-video {
+  color: white;
+}
+
+.play-icon {
+  background-color: #ff3366;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+  
+  .nav-links {
+    display: none; 
+  }
+
+ 
+  .hero-title {
+    font-size: 2rem; 
+    line-height: 1.3;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+ 
+  .hero-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .btn {
+    width: 100%;
+    max-width: 250px;
+    justify-content: center;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: sans-serif;
+}
+
+
+.logo-icon {
+  display: flex;
+  align-items: center;
+  gap: 6px; 
+  height: 40px; 
+}
+
+
+.bar {
+  width: 8px; 
+  border-radius: 10px; 
+}
+
+
+.bar-1 {
+  height: 38px;
+  background: linear-gradient(to bottom, #ff007f, #ff5e62);
+}
+
+
+.bar-2 {
+  height: 28px;
+  background: linear-gradient(to bottom, #ff9900, #ffcc00);
+}
+
+
+.bar-3 {
+  height: 22px;
+  background: linear-gradient(to bottom, #00d2ff, #3a7bd5);
+}
+
+
+.logo-text {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
